@@ -1,0 +1,21 @@
+hetzner-inference:
+  name: Hetzner Inference
+  base_url: https://inference.hetzner.com/v1
+  key_env: HETZNER
+  model: z-ai/glm-5.3
+  models:
+    Aleph-Alpha/Kolibri-1:
+      context_length: 262144
+    BAAI/bge-m3:
+      context_length: 8192
+    baai/bge-m3:
+      context_length: 8192
+    z-ai/glm-5.3:
+      context_length: 1048576
+    z-ai/glm-5.3-flash:
+      context_length: 1048576
+    zai-org/GLM-5.3:
+      context_length: 1048576
+    zai-org/GLM-5.3-Flash:
+      context_length: 1048576
+  models_discovered: true

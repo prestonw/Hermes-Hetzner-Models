@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-hetzner-models"
+version = "0.1.0"
+description = "Discover Hetzner Inference models and generate Hermes Agent provider config"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Will Preston" }]
+keywords = ["hermes-agent", "hetzner", "inference", "llm", "openai-compatible"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+hetzner-models = "hetzner_models.cli:main"
+
+[tool.setuptools]
+packages = ["hetzner_models"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
